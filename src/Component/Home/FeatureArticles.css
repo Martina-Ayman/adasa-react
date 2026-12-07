@@ -1,0 +1,27 @@
+.secation-feature{
+    padding-inline: 16px;
+    padding-block: 8px;
+    font-size: 14px;
+    line-height: 1.42857;
+    font-weight: 500;
+    color: #f97316;
+    background: #f973161a;
+    border: 1px solid #f973164d;
+    border-radius: 3.40282e38px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.secation-feature::before{
+    content: "";
+    height: 6px;
+    width: 6px;
+    background: #f97316;
+    border-radius: 9999px;
+    animation: 2s infinite pulse;
+}
+
+.font-xl{
+    font-size: 18px;
+    color: #a1a1a1;
+}
